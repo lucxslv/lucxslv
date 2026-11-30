@@ -16,6 +16,14 @@
   Sou o <b>Lucas</b>, estudante de <b>Engenharia Mecânica</b> com o pé na <b>programação</b> e na <b>eletrônica</b>. Curto explorar como software e hardware se conectam por pura curiosidade e diversão, sempre tirando ideias do papel na prática — o que explica a coleção de projetos e experimentos aleatórios aqui nos meus repositórios kakakkak.
 </p>
 
+<br>
+<div align="center">
+  <br />
+  <kbd>&nbsp;&nbsp;<b>f(x) = solve</b> &nbsp;|&nbsp; x &isin; { código, hardware, mecânica }&nbsp;&nbsp;</kbd>
+  <br /><br />
+</div>
+<br>
+
 <br/>
 
 <!-- ============================= -->
